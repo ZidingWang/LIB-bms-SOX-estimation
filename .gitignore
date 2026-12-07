@@ -1,0 +1,24 @@
+# MATLAB and Simulink cache files and backups
+slprj/
+*.slxc
+*.slx.autosave
+*.asv
+*.m~
+*.mex*
+
+# Local HPPC example files
+/+sox/demo_hppc.m
+/+sox/demo_hppc_current.m
+/+sox/demo_hppc_voltage.m
+
+# Local replay results
+/results/
+states.csv
+metrics.csv
+timeseries.csv
+matlab_simulink_parity.csv
+sox_overview.png
+
+# OS-generated files
+.DS_Store
+Thumbs.db
